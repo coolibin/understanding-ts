@@ -1,0 +1,37 @@
+{
+  "name": "understanding-ts",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/coolibin/understanding-ts#readme",
+  "bugs": {
+    "url": "https://github.com/coolibin/understanding-ts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coolibin/understanding-ts.git"
+  },
+  "license": "ISC",
+  "author": "AlCoolibin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -w",
+    "test": "test",
+    "start": "lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "lite-server": {
+    "port": 3000,
+    "open": true,
+    "files": [
+      "./**/*.html",
+      "./**/*.css",
+      "./**/*.js"
+    ],
+    "server": {
+      "baseDir": "./"
+    }
+  }
+}
